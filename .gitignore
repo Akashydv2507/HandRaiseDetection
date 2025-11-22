@@ -1,0 +1,20 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserdata/
+*.xcuserstate
+
+# Swift Package Manager
+.build/
+
+# CocoaPods
+Pods/
+Podfile.lock
+*.xcworkspace
+
+# Archives
+*.ipa
+*.xcarchive
+
+# Misc
+.DS_Store
